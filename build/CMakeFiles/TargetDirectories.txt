@@ -1,0 +1,5 @@
+/Users/kenechukwumark/NeptuneMfb/mobile-facial-sdk/build/CMakeFiles/tflite_lib.dir
+/Users/kenechukwumark/NeptuneMfb/mobile-facial-sdk/build/CMakeFiles/facial_sdk.dir
+/Users/kenechukwumark/NeptuneMfb/mobile-facial-sdk/build/CMakeFiles/test_face_detector.dir
+/Users/kenechukwumark/NeptuneMfb/mobile-facial-sdk/build/CMakeFiles/edit_cache.dir
+/Users/kenechukwumark/NeptuneMfb/mobile-facial-sdk/build/CMakeFiles/rebuild_cache.dir

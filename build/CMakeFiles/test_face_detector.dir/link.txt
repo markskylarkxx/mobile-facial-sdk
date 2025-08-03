@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_face_detector.dir/src/test/test_face_detector.cpp.o -o test_face_detector  -Wl,-rpath,/Users/kenechukwumark/NeptuneMfb/mobile-facial-sdk/build libfacial_sdk.dylib
